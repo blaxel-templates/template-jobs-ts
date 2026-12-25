@@ -21,11 +21,11 @@ importers:
   .:
     dependencies:
       '@blaxel/core':
-        specifier: 0.3.48
-        version: 0.3.48(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(debug@4.4.3)
+        specifier: 0.3.50
+        version: 0.3.50(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))
       '@blaxel/telemetry':
-        specifier: 0.3.48
-        version: 0.3.48(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(debug@4.4.3)(zod@4.6.6)
+        specifier: 0.3.50
+        version: 0.3.50(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(zod@4.6.6)
     devDependencies:
       '@types/express':
         specifier: ^5.0.6
@@ -94,12 +94,12 @@ packages:
     resolution: {integrity: sha512-cmG40u10QFEUrYXWYom6Lo6DLR+pND3wWABTTT9Nf7zg9F7BD46KNj+STekndp9Kg5ZAIPA0WxmTI0IwRvKvvQ==}
     engines: {node: '>=18'}
 
-  '@blaxel/core@0.3.48':
-    resolution: {integrity: sha512-ii/yMIcn+PSnTnXyTCKDgaBwDQdhj8AElVdPicvVAUwbj+a/s0FFOR/GDz3DAj7PzT8L7stXlU5DZzG8yEYyww==}
+  '@blaxel/core@0.3.50':
+    resolution: {integrity: sha512-UhMCun+eV3rTy2ypHv5S/ZJzWT1pyRT6oUFMnH479kfFtHqqsdpvIe4ffrFermI8wET1rioJRV2ewyL0vBlK9Q==}
     engines: {node: '>=18'}
 
-  '@blaxel/telemetry@0.3.48':
-    resolution: {integrity: sha512-PyREoYi9BHFbcuAZU/W5fsmWvSygJHPkkQmYXhLqvCG2jIa8XV5IoxnFLLfno3CgA7pBylsbo0UliSM9L1gt3g==}
+  '@blaxel/telemetry@0.3.50':
+    resolution: {integrity: sha512-KtttoZK276ZumBcDuLtpsmyIJDduqfpYf6Xtq9Xl+rVWVZjiqZe9NU2NOMtnEb2JaOfraz4tgI9CaDOtssmYgQ==}
     engines: {node: '>=18'}
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -1530,12 +1530,12 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@blaxel/core@0.3.48(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(debug@4.4.3)':
+  '@blaxel/core@0.3.50(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))':
     dependencies:
       '@hey-api/client-fetch': 0.10.2(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))
       '@modelcontextprotocol/sdk': 1.32.1(zod@4.6.6)
       archiver: 7.0.1
-      axios: 1.20.0(debug@4.4.3)
+      axios: 1.20.0
       dockerfile-ast: 0.7.1
       dotenv: 17.4.2
       form-data: 4.0.6
@@ -1556,14 +1556,14 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@blaxel/telemetry@0.3.48(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(debug@4.4.3)(zod@4.6.6)':
+  '@blaxel/telemetry@0.3.50(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(zod@4.6.6)':
     dependencies:
       '@ai-sdk/anthropic': 2.0.109(zod@4.6.6)
       '@ai-sdk/cerebras': 1.0.63(zod@4.6.6)
       '@ai-sdk/google': 2.0.102(zod@4.6.6)
       '@ai-sdk/groq': 2.0.57(zod@4.6.6)
       '@ai-sdk/openai': 2.0.133(zod@4.6.6)
-      '@blaxel/core': 0.3.48(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))(debug@4.4.3)
+      '@blaxel/core': 0.3.50(@hey-api/openapi-ts@0.99.0(typescript@6.0.3))
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.200.0
       '@opentelemetry/exporter-logs-otlp-http': 0.200.0(@opentelemetry/api@1.9.1)
@@ -1742,7 +1742,7 @@ snapshots:
     dependencies:
       '@hono/node-server': 2.1.4(hono@4.13.13)
       ajv: 8.20.0
-      ajv-formats: 3.0.1
+      ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
       cors: 2.8.6
       cross-spawn: 7.0.6
@@ -2010,8 +2010,8 @@ snapshots:
       '@opentelemetry/api': 1.9.0
       zod: 4.6.6
 
-  ajv-formats@3.0.1:
-    dependencies:
+  ajv-formats@3.0.1(ajv@8.20.0):
+    optionalDependencies:
       ajv: 8.20.0
 
   ajv@8.20.0:
@@ -2063,9 +2063,9 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.20.0(debug@4.4.3):
+  axios@1.20.0:
     dependencies:
-      follow-redirects: 1.16.1(debug@4.4.3)
+      follow-redirects: 1.16.1
       form-data: 4.0.6
       https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
@@ -2394,9 +2394,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  follow-redirects@1.16.1(debug@4.4.3):
-    optionalDependencies:
-      debug: 4.4.3
+  follow-redirects@1.16.1: {}
 
   foreground-child@3.3.1:
     dependencies:
